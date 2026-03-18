@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 Amazon Big Spring Sale 2026 — Top Deals</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #080c10;
+    --surface: #0e1420;
+    --card: #131a28;
+    --border: #1e2d45;
+    --accent: #ff6b00;
+    --accent2: #ffaa00;
+    --text: #e8edf5;
+    --muted: #6b7a95;
+    --green: #00e676;
+    --red: #ff3d57;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Animated background grid */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,107,0,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,107,0,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .container { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 60px 20px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: -100px; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(255,107,0,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,107,0,0.1);
+    border: 1px solid rgba(255,107,0,0.3);
+    color: var(--accent);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 100px;
+    margin-bottom: 24px;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255,107,0,0.4); }
+    50% { box-shadow: 0 0 0 8px rgba(255,107,0,0); }
+  }
+
+  .dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; animation: blink 1s step-end infinite; }
+  @keyframes blink { 0%, 100% { opacity:1; } 50% { opacity:0; } }
+
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(52px, 10vw, 110px);
+    line-height: 0.9;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, #fff 0%, var(--accent2) 50%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 20px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    color: var(--muted);
+    max-width: 500px;
+    margin: 0 auto 32px;
+    line-height: 1.7;
+  }
+
+  .countdown-wrap {
+    display: inline-flex;
+    gap: 4px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 24px;
+    margin-bottom: 16px;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .countdown-label {
+    font-size: 11px;
+    font-family: 'Space Mono', monospace;
+    color: var(--muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .countdown-timer {
+    font-family: 'Space Mono', monospace;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: 2px;
+  }
+
+  .sale-dates {
+    font-size: 13px;
+    color: var(--muted);
+    font-family: 'Space Mono', monospace;
+  }
+
+  /* ── DEALS GRID ── */
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, var(--border), transparent);
+  }
+
+  .section-sub {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+
+  .deals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    margin-bottom: 60px;
+  }
+
+  .deal-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.5s forwards;
+  }
+
+  @keyframes fadeUp {
+    to { opacity:1; transform: translateY(0); }
+  }
+
+  .deal-card:nth-child(1) { animation-delay: 0.05s; }
+  .deal-card:nth-child(2) { animation-delay: 0.10s; }
+  .deal-card:nth-child(3) { animation-delay: 0.15s; }
+  .deal-card:nth-child(4) { animation-delay: 0.20s; }
+  .deal-card:nth-child(5) { animation-delay: 0.25s; }
+  .deal-card:nth-child(6) { animation-delay: 0.30s; }
+  .deal-card:nth-child(7) { animation-delay: 0.35s; }
+  .deal-card:nth-child(8) { animation-delay: 0.40s; }
+
+  .deal-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255,107,0,0.4);
+    box-shadow: 0 20px 60px rgba(255,107,0,0.1), 0 0 0 1px rgba(255,107,0,0.1);
+  }
+
+  .deal-img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #0a1118;
+    padding: 20px;
+  }
+
+  .deal-body { padding: 16px; flex: 1; display: flex; flex-direction: column; }
+
+  .deal-category {
+    font-size: 10px;
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .deal-title {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    color: var(--text);
+    flex: 1;
+  }
+
+  .deal-rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .stars { color: var(--accent2); font-size: 12px; }
+  .rating-count { font-size: 11px; color: var(--muted); font-family: 'Space Mono', monospace; }
+
+  .deal-price-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .deal-price {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Space Mono', monospace;
+    color: var(--green);
+  }
+
+  .deal-original {
+    font-size: 14px;
+    color: var(--muted);
+    text-decoration: line-through;
+    font-family: 'Space Mono', monospace;
+  }
+
+  .deal-discount {
+    margin-left: auto;
+    background: rgba(255,107,0,0.15);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    font-family: 'Space Mono', monospace;
+    padding: 4px 8px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,107,0,0.3);
+  }
+
+  .cta-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #000;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 10px;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s, transform 0.1s;
+    border: none;
+    cursor: pointer;
+  }
+
+  .cta-btn:hover { opacity: 0.9; transform: scale(0.99); }
+
+  /* HOT badge */
+  .hot-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--red);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    font-family: 'Space Mono', monospace;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .prime-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(0,230,118,0.1);
+    color: var(--green);
+    border: 1px solid rgba(0,230,118,0.3);
+    font-size: 10px;
+    font-family: 'Space Mono', monospace;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 1px;
+  }
+
+  /* ── CATEGORIES BAR ── */
+  .cats {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+  }
+
+  .cat-chip {
+    padding: 8px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-size: 13px;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.2s;
+    user-select: none;
+  }
+
+  .cat-chip:hover, .cat-chip.active {
+    background: rgba(255,107,0,0.1);
+    border-color: rgba(255,107,0,0.4);
+    color: var(--accent);
+  }
+
+  /* ── BANNER SECTION ── */
+  .sale-banner {
+    background: linear-gradient(135deg, #0e1f38 0%, #1a0e05 100%);
+    border: 1px solid rgba(255,107,0,0.2);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .sale-banner::before {
+    content: 'BIG SPRING SALE';
+    position: absolute;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 120px;
+    color: rgba(255,107,0,0.04);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    pointer-events: none;
+    letter-spacing: 4px;
+  }
+
+  .sale-banner h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #fff, var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .sale-banner p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .sale-banner .main-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #000;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 32px;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s, transform 0.2s;
+    box-shadow: 0 8px 32px rgba(255,107,0,0.3);
+  }
+
+  .sale-banner .main-cta:hover { opacity: 0.9; transform: translateY(-2px); }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 32px 20px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  footer a { color: var(--accent); text-decoration: none; }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    h1 { font-size: 56px; }
+    .deals-grid { grid-template-columns: 1fr; }
+    .sale-banner { padding: 24px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div style="position:relative;z-index:2;">
+    <div class="badge">
+      <span class="dot"></span>
+      LIVE DEALS — UPDATED DAILY
+    </div>
+    <h1>TOP DEALS<br>AMAZON USA</h1>
+    <p class="subtitle">Amazon's Big Spring Sale is coming — early deals are already live. Don't miss the hottest discounts of the season.</p>
+    <div class="countdown-wrap">
+      <div>
+        <div class="countdown-label">Sale Starts In</div>
+        <div class="countdown-timer" id="timer">00:00:00:00</div>
+      </div>
+    </div>
+    <br>
+    <div class="sale-dates">📅 BIG SPRING SALE: MARCH 25–31, 2026</div>
+  </div>
+</section>
+
+<!-- ═══════════ DEALS ═══════════ -->
+<div class="container">
+
+  <!-- Category Filter -->
+  <div class="cats">
+    <div class="cat-chip active" onclick="filterDeals('all', this)">🔥 All Deals</div>
+    <div class="cat-chip" onclick="filterDeals('tech', this)">📱 Tech</div>
+    <div class="cat-chip" onclick="filterDeals('home', this)">🏠 Home</div>
+    <div class="cat-chip" onclick="filterDeals('audio', this)">🎧 Audio</div>
+    <div class="cat-chip" onclick="filterDeals('travel', this)">🧳 Travel</div>
+    <div class="cat-chip" onclick="filterDeals('kitchen', this)">🍳 Kitchen</div>
+  </div>
+
+  <div class="section-title">Hot Deals Right Now</div>
+  <p class="section-sub">Early picks — verified discounts before the main sale drops March 25</p>
+
+  <div class="deals-grid" id="dealsGrid">
+
+    <!-- CARD 1 -->
+    <div class="deal-card" data-cat="tech">
+      <span class="hot-badge">🔥 HOT</span>
+      <span class="prime-badge">PRIME</span>
+      <img class="deal-img" src="https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SL1500_.jpg" alt="Apple AirPods Pro 3" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=AirPods+Pro+3'">
+      <div class="deal-body">
+        <div class="deal-category">📱 Tech / Audio</div>
+        <div class="deal-title">Apple AirPods Pro 3 — Best-in-class noise cancellation, all-day battery</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-count">(12,400+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$199</span>
+          <span class="deal-original">$249</span>
+          <span class="deal-discount">-20%</span>
+        </div>
+        <a class="cta-btn" href="https://amzn.to/4rC5Qau" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="deal-card" data-cat="home">
+      <span class="hot-badge">50% OFF</span>
+      <img class="deal-img" src="https://i.postimg.cc/vTJVqcKx/611F8lk-S5LL-AC-SL1500.jpg" alt="Shark TurboBlade" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=Shark+TurboBlade'">
+      <div class="deal-body">
+        <div class="deal-category">🏠 Home Appliances</div>
+        <div class="deal-title">Shark TurboBlade Cool + Heat – 2-in-1 Bladeless Tower Fan</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(750+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$199</span>
+          <span class="deal-original">$399</span>
+          <span class="deal-discount">-50%</span>
+        </div>
+        <a class="cta-btn" href="https://amzn.to/4cTFCNe" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="deal-card" data-cat="tech">
+      <img class="deal-img" src="https://i.postimg.cc/mgRjNgFK/61a-PY8od-PSL-AC-SL1500.jpg" alt="Apple iPad" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=Apple+iPad'">
+      <div class="deal-body">
+        <div class="deal-category">📱 Tech / Tablets</div>
+        <div class="deal-title">Apple iPad 11-inch: A16 chip</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-count">(20,000+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$299</span>
+          <span class="deal-original">$349</span>
+          <span class="deal-discount">-14%</span>
+        </div>
+        <a class="cta-btn" href="https://amzn.to/4rAWVpS" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="deal-card" data-cat="home">
+      <span class="hot-badge">$250 OFF</span>
+      <span class="prime-badge">PRIME</span>
+      <img class="deal-img" src="https://i.postimg.cc/gkGLgXNj/61RJLs-b-X7L-AC-SL1500.jpg" alt="Roborock Qrevo" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=Roborock+Qrevo'">
+      <div class="deal-body">
+        <div class="deal-category">🏠 Smart Home</div>
+        <div class="deal-title">Roborock Qrevo Series Robot Vacuum and Mop</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(1500+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$399</span>
+          <span class="deal-original">$649</span>
+          <span class="deal-discount">-38%</span>
+        </div>
+        <a class="cta-btn" href="https://amzn.to/4rF990P" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="deal-card" data-cat="audio">
+      <img class="deal-img" src="https://i.postimg.cc/3JrWXMxf/61BGLYEN-x-L-AC-SL1500.jpg" alt="Sony WH-1000XM5" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=Sony+XM5'">
+      <div class="deal-body">
+        <div class="deal-category">🎧 Audio</div>
+        <div class="deal-title">Sony WH-1000XM5 Headphones — Best price of the year, flagship ANC</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-count">(19,000+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$278</span>
+          <span class="deal-original">$399</span>
+          <span class="deal-discount">-30%</span>
+        </div>
+        <a class="cta-btn" href="https://www.amazon.com/s?k=Sony+WH-1000XM5&tag=YOUR-AFFILIATE-TAG-HERE" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="deal-card" data-cat="travel">
+      <img class="deal-img" src="https://i.postimg.cc/rsZTGPfQ/81UKNDa-QDk-L-AC-SL1500.jpg" alt="Samsonite Luggage" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=Samsonite'">
+      <div class="deal-body">
+        <div class="deal-category">🧳 Travel</div>
+        <div class="deal-title">Samsonite Carry-On Hardside Suitcase — 41% off, spinner wheels</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(17,500+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$129</span>
+          <span class="deal-original">$219</span>
+          <span class="deal-discount">-41%</span>
+        </div>
+        <a class="cta-btn" href="https://amzn.to/4uxNBG0" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+    <!-- CARD 7 -->
+    <div class="deal-card" data-cat="audio">
+      <img class="deal-img" src="https://i.postimg.cc/7YCr8Xsx/71r-Cj-MJSN1L-AC-SL1500.jpg" alt="Sonos Roam 2" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=Sonos+Roam+2'">
+      <div class="deal-body">
+        <div class="deal-category">🎧 Audio / Speakers</div>
+        <div class="deal-title">Sonos Roam 2 Portable Speaker — First-ever discount, premium sound</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-count">(1,300+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$139</span>
+          <span class="deal-original">$179</span>
+          <span class="deal-discount">-22%</span>
+        </div>
+        <a class="cta-btn" href="https://amzn.to/4sVeFO0" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+    <!-- CARD 8 -->
+    <div class="deal-card" data-cat="kitchen">
+      <span class="hot-badge">EARLY DEAL</span>
+      <img class="deal-img" src="https://i.postimg.cc/3xThXm1x/61G-Z-T2EFL-AC.jpg" alt="Ninja Air Fryer" onerror="this.src='https://via.placeholder.com/280x180/0a1118/ff6b00?text=Ninja+10-in-1'">
+      <div class="deal-body">
+        <div class="deal-category">🍳 Kitchen</div>
+        <div class="deal-title">Ninja Prestige Smart XL with Pro Cook System</div>
+        <div class="deal-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(220+)</span>
+        </div>
+        <div class="deal-price-row">
+          <span class="deal-price">$249</span>
+          <span class="deal-original">$429</span>
+          <span class="deal-discount">-42%</span>
+        </div>
+        <a class="cta-btn" href="https://amzn.to/4bvzBnz" target="_blank" rel="noopener">
+          🛒 View Deal on Amazon
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /deals-grid -->
+
+  <!-- ═══ BIG SALE BANNER ═══ -->
+  <div class="sale-banner">
+    <h2>🌸 Big Spring Sale — March 25–31</h2>
+    <p>Open to ALL shoppers (not just Prime members). 35+ categories, daily drops, Lightning deals & Doorbusters up to 40% off.</p>
+    <a class="main-cta" href="https://www.amazon.com/gp/goldbox?discounts-widget=%2522%257B%255C%2522state%255C%2522%253A%257B%255C%2522refinementFilters%255C%2522%253A%257B%255C%2522reviewRating%255C%2522%253A%255B%255C%25224%255C%2522%255D%257D%257D%252C%255C%2522version%255C%2522%253A1%257D%2522" target="_blank" rel="noopener">
+      🔥 See All Deals on Amazon →
+    </a>
+  </div>
+
+</div><!-- /container -->
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <p>As an Amazon Associate, I earn from qualifying purchases. Prices may vary.<br>
+  Deals updated daily — last updated <strong>March 18, 2026</strong></p>
+  <br>
+  <p style="color:#3a4a60">Built with ❤️
+</footer>
+
+<script>
+  // ── Countdown to March 25, 2026 ──
+  function updateTimer() {
+    const saleStart = new Date('2026-03-25T03:00:00Z');
+    const now = new Date();
+    const diff = saleStart - now;
+
+    if (diff <= 0) {
+      document.getElementById('timer').textContent = 'SALE IS LIVE!';
+      return;
+    }
+
+    const days = Math.floor(diff / 86400000);
+    const hrs  = Math.floor((diff % 86400000) / 3600000);
+    const mins = Math.floor((diff % 3600000) / 60000);
+    const secs = Math.floor((diff % 60000) / 1000);
+
+    document.getElementById('timer').textContent =
+      `${String(days).padStart(2,'0')}d ${String(hrs).padStart(2,'0')}h ${String(mins).padStart(2,'0')}m ${String(secs).padStart(2,'0')}s`;
+  }
+
+  setInterval(updateTimer, 1000);
+  updateTimer();
+
+  // ── Category Filter ──
+  function filterDeals(cat, el) {
+    document.querySelectorAll('.cat-chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+
+    document.querySelectorAll('.deal-card').forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
+
+</body>
+</html>
